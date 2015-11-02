@@ -1,6 +1,6 @@
 Welcome to the face-detector wiki!
 
-![](https://github.com/meriembendris/opencv-utils/blob/master/images/faceDetection.jpg)
+![](https://github.com/meriembendris/ADNVideo/blob/master/images/faceDetection.jpg)
 
 
 The face detector is based on the [Haar Cascades classifiers](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html). To use the face detector do:
